@@ -1,0 +1,6 @@
+{
+  "name": "Habibis",
+  "description": "An artisanal digital marketplace connecting independent creators with conscious consumers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
